@@ -79,18 +79,17 @@ internal sealed class Library
 
     public void DisplayBooks()
     {
-        if (_books.Count > 0)
-        {
-            Console.WriteLine($"Books in the {nameof(Library)}:");
-            
-            foreach (var book in _books)
-            {
-                Console.WriteLine(book.ToString());
-            }
-        }
-        else
+        if (_books.Count == 0)
         {
             Console.WriteLine($"The {nameof(Library)} is empty.");
+            return;
+        }
+        
+        Console.WriteLine($"Books in the {nameof(Library)}:");
+            
+        foreach (var book in _books)
+        {
+            Console.WriteLine(book.ToString());
         }
     }
 }
