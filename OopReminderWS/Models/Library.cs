@@ -89,7 +89,7 @@ internal sealed class Library
             
         foreach (var book in _books)
         {
-            Console.WriteLine(book.ToString());
+            Console.WriteLine(book);
         }
     }
 }
