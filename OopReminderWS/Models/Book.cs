@@ -1,6 +1,6 @@
 namespace OopReminderWS.Models;
 
-public class Book(
+internal sealed class Book(
     string title, 
     string author)
 {

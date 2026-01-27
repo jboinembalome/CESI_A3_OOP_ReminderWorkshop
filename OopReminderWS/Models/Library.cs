@@ -1,6 +1,6 @@
 namespace OopReminderWS.Models;
 
-internal class Library
+internal sealed class Library
 {
     private readonly List<Book> _books = new();
 
