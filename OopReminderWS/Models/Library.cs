@@ -2,7 +2,7 @@ namespace OopReminderWS.Models;
 
 internal sealed class Library
 {
-    private readonly List<Book> _books = new();
+    private readonly List<Book> _books = [];
 
     public void AddBook(Book book)
     {
